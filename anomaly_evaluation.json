@@ -1,0 +1,15 @@
+{
+  "rows": 744,
+  "injected_anomaly_rows": 9,
+  "flagged_rows": 23,
+  "true_positives": 9,
+  "false_positives": 14,
+  "false_negatives": 0,
+  "precision": 0.391,
+  "recall": 1.0,
+  "f1": 0.562,
+  "injected_events": 3,
+  "events_detected": 3,
+  "source_identification_accuracy_on_tp": 1.0,
+  "contamination": 0.03
+}

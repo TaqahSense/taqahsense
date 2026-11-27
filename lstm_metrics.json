@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-11-27 05:37:56",
+  "target": "global_active_power (kW)",
+  "lookback_hours": 24,
+  "epochs": 15,
+  "train_samples": 576,
+  "test_samples": 144,
+  "rmse_kw": 0.9482,
+  "mae_kw": 0.5195,
+  "baseline_persistence_rmse_kw": 0.9095,
+  "baseline_seasonal_naive_rmse_kw": 1.363,
+  "risk_level": "MODERATE RISK",
+  "peak_forecast_kw": 6.86,
+  "threshold_kw": 7.97,
+  "recent_avg_kw": 5.9
+}

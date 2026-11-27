@@ -1,0 +1,13 @@
+pandas
+numpy
+requests
+streamlit
+plotly
+fastapi
+uvicorn
+python-dotenv
+scikit-learn
+joblib
+tensorflow
+paho-mqtt
+supabase
